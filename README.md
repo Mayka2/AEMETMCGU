@@ -21,7 +21,7 @@ raiz-del-proyecto/
 ├── backend/        # Código del servidor Node + Express
 │   ├── src/app.js
 │   ├── server.js
-│   └── .env        # Clave de AEMET (NO subir a GitHub)
+│   └── .env        # Clave de AEMET 
 └── frontend/       # Aplicación React
     ├── src/App.js
     ├── src/components/Buscador.jsx
